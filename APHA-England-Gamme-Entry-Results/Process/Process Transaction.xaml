@@ -227,7 +227,7 @@
       <AssemblyReference>UiPath.CV.Activities</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Flowchart sap2010:Annotation.AnnotationText="Invoke major steps of the business process, which are usually implemented by multiple subworkflows.&#xA;&#xA;If a BusinessRuleException is thrown, the transaction is skipped. &#xA;If another kind of exception occurs, the current transaction can be retried. " sap:VirtualizedContainerService.HintSize="1518.2857142857142,1067.4285714285713" sap2010:WorkflowViewState.IdRef="Flowchart_1">
+  <Flowchart sap2010:Annotation.AnnotationText="Invoke major steps of the business process, which are usually implemented by multiple subworkflows.&#xA;&#xA;If a BusinessRuleException is thrown, the transaction is skipped. &#xA;If another kind of exception occurs, the current transaction can be retried. " sap:VirtualizedContainerService.HintSize="1561.7142857142858,984.7995238095237" sap2010:WorkflowViewState.IdRef="Flowchart_1">
     <Flowchart.Variables>
       <Variable x:TypeArguments="x:String" Name="strWSANumber" />
       <Variable x:TypeArguments="x:Boolean" Name="boolResample" />
@@ -277,7 +277,7 @@
           <av:Size x:Key="ShapeSize">109.71428571428571,69.71428571428571</av:Size>
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
-      <ui:ForEachFileX DisplayName="For Each Saved Attachement" Folder="[g_Config(&quot;AttachmentsFilepath&quot;).ToString]" sap:VirtualizedContainerService.HintSize="634.2857142857143,896.5714285714286" sap2010:WorkflowViewState.IdRef="ForEachFileX_2" IncludeSubDirectories="False" OrderBy="NameAscFirst" SkipFolderWithoutPermission="False">
+      <ui:ForEachFileX DisplayName="For Each Saved Attachement" Folder="[g_Config(&quot;AttachmentsFilepath&quot;).ToString]" sap:VirtualizedContainerService.HintSize="634.2857142857143,893.1428571428571" sap2010:WorkflowViewState.IdRef="ForEachFileX_2" IncludeSubDirectories="False" OrderBy="NameAscFirst" SkipFolderWithoutPermission="False">
         <ui:ForEachFileX.Body>
           <ActivityAction x:TypeArguments="si:FileInfo, x:Int32">
             <ActivityAction.Argument1>
@@ -286,7 +286,7 @@
             <ActivityAction.Argument2>
               <DelegateInArgument x:TypeArguments="x:Int32" Name="CurrentIndex" />
             </ActivityAction.Argument2>
-            <Flowchart DisplayName="Extract MetaData and Rename File" sap:VirtualizedContainerService.HintSize="1518.2857142857142,1067.4285714285713" sap2010:WorkflowViewState.IdRef="Flowchart_2">
+            <Flowchart DisplayName="Extract MetaData and Rename File" sap:VirtualizedContainerService.HintSize="1561.7142857142856,984.7995238095237" sap2010:WorkflowViewState.IdRef="Flowchart_2">
               <Flowchart.Variables>
                 <Variable x:TypeArguments="sd1:DataTable" Name="dtExtractedResults" />
                 <Variable x:TypeArguments="x:String" Name="strTestText" />
@@ -322,7 +322,7 @@
                         <av:PointCollection x:Key="ConnectorLocation">809.8571428571429,204.71428571428572 809.8571428571429,255</av:PointCollection>
                       </scg:Dictionary>
                     </sap:WorkflowViewStateService.ViewState>
-                    <Sequence DisplayName="Extract information from Email " sap:VirtualizedContainerService.HintSize="553.1428571428571,2165.714285714286" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                    <Sequence DisplayName="Extract information from Email " sap:VirtualizedContainerService.HintSize="109.71428571428571,69.71428571428571" sap2010:WorkflowViewState.IdRef="Sequence_4">
                       <Sequence.Variables>
                         <Variable x:TypeArguments="x:String" Name="strExtractedText" />
                         <Variable x:TypeArguments="sd2:Image" Name="Image" />
@@ -1134,38 +1134,38 @@ ToList()]</InArgument>
                                         <av:PointCollection x:Key="ConnectorLocation">669.8571428571429,554.7142857142857 669.8571428571429,629.8571428571429 755,629.8571428571429</av:PointCollection>
                                       </scg:Dictionary>
                                     </sap:WorkflowViewStateService.ViewState>
-                                    <Sequence DisplayName="Pause Point 1" sap:VirtualizedContainerService.HintSize="109.71428571428571,69.71428571428571" sap2010:WorkflowViewState.IdRef="Sequence_141">
+                                    <Sequence DisplayName="Pause Point 1" sap:VirtualizedContainerService.HintSize="518.8571428571429,1140" sap2010:WorkflowViewState.IdRef="Sequence_141">
                                       <sap:WorkflowViewStateService.ViewState>
                                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                         </scg:Dictionary>
                                       </sap:WorkflowViewStateService.ViewState>
-                                      <InvokeMethod DisplayName="Invoke Method" sap:VirtualizedContainerService.HintSize="450.2857142857143,172" sap2010:WorkflowViewState.IdRef="InvokeMethod_33" MethodName="Stop">
+                                      <InvokeMethod DisplayName="Invoke Method" sap:VirtualizedContainerService.HintSize="484.57142857142856,171.42857142857142" sap2010:WorkflowViewState.IdRef="InvokeMethod_33" MethodName="Stop">
                                         <InvokeMethod.TargetObject>
                                           <InArgument x:TypeArguments="sd:Stopwatch">[g_swProcessingTimer]</InArgument>
                                         </InvokeMethod.TargetObject>
                                       </InvokeMethod>
-                                      <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Always" DisplayName="Edge Customer Service Centre and Internationa" sap:VirtualizedContainerService.HintSize="450.2857142857143,750.8571428571429" sap2010:WorkflowViewState.IdRef="NApplicationCard_15" InteractionMode="DebuggerApi" OpenMode="Always" ScopeGuid="25edc4e4-4dcc-41ad-ac38-5af74751f920" Version="V2">
+                                      <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Edge Customer Service Centre and Internationa" sap:VirtualizedContainerService.HintSize="484.57142857142856,746.2857142857143" sap2010:WorkflowViewState.IdRef="NApplicationCard_43" ScopeGuid="9c9deb6e-fc46-4095-a40e-5bf42f7cd9f5" Version="V2">
                                         <uix:NApplicationCard.Body>
                                           <ActivityAction x:TypeArguments="x:Object">
                                             <ActivityAction.Argument>
                                               <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
                                             </ActivityAction.Argument>
-                                            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="416,498.85714285714283" sap2010:WorkflowViewState.IdRef="Sequence_142">
+                                            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450.2857142857143,494.85714285714283" sap2010:WorkflowViewState.IdRef="Sequence_443">
                                               <sap:WorkflowViewStateService.ViewState>
                                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                 </scg:Dictionary>
                                               </sap:WorkflowViewStateService.ViewState>
-                                              <d:Generic_PopUp OUT_ProcessType="{x:Null}" OUT_strButtonSelected="{x:Null}" DisplayName="Generic PopUp" sap:VirtualizedContainerService.HintSize="381.7142857142857,436.57142857142856" IN_CSS_filepath="[&quot;/file://&quot; + Directory.GetCurrentDirectory + &quot;\Assets\Generic\PausePoint.css&quot;]" IN_ErrorMessage="The stop button was pressed" IN_PopupMessage="[&quot;&lt;h1&gt;Pause Point #1&lt;/h1&gt;&lt;p&gt;I have uploaded the file to SPOL under the name - &quot; + strNewFileName + &quot;. Please check I have uploaded this correctly, and when you are happy, click Continue.&lt;/p&gt;&quot;]" IN_PopupTitle="Department for Environment, Food and Rural Affairs" IN_WidthHeight="[{500,350}]" sap2010:WorkflowViewState.IdRef="Generic_PopUp_9" />
+                                              <d:Generic_PopUp OUT_ProcessType="{x:Null}" OUT_strButtonSelected="{x:Null}" DisplayName="Generic PopUp" sap:VirtualizedContainerService.HintSize="416,432.57142857142856" IN_CSS_filepath="[&quot;/file://&quot; + Directory.GetCurrentDirectory + &quot;\Assets\Generic\PausePoint.css&quot;]" IN_ErrorMessage="The stop button was pressed" IN_PopupMessage="[&quot;&lt;h1&gt;Pause Point #1&lt;/h1&gt;&lt;p&gt;I have uploaded the file to SPOL under the name - &quot; + strNewFileName + &quot;. Please check I have uploaded this correctly, and when you are happy, click Continue.&lt;/p&gt;&quot;]" IN_PopupTitle="Department for Environment, Food and Rural Affairs" IN_WidthHeight="[{500,350}]" sap2010:WorkflowViewState.IdRef="Generic_PopUp_50" />
                                             </Sequence>
                                           </ActivityAction>
                                         </uix:NApplicationCard.Body>
                                         <uix:NApplicationCard.TargetApp>
-                                          <uix:TargetApp Area="-12, -12, 3864, 2340" BrowserType="Edge" ContentHash="aTK6sP28_kqY6ZD4P-QVKA" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAGdYAABnWARjRyu0AAAL4SURBVDhPjZNJTFNBGMdn5rVAy6KoUUxcXkiMxoOaqByMiVy8G03UqAkYUEEgGHBXBEXSKIoUDBUQSqFll4qsFaUgXcBqH0vDojFPjYk3nnpQT/P3CT2YiMHf9fv/Zuabb4YsiPx2j24y4Fw+OjEb6w9gh/TGuVeSE4PVRZiZyWWBAA/zvcYytw/rXa+wxTOO3cOTiBsayw2m/kEgkEhGxznxjEDb70KkYxCrel/w2F4X39zrxqbOIYgtffHB9N9Qn99JhrygjgEwuwNhTV1YYuvASlsnVtu6EFP7BCsq25zB+AIMeEC6+kGaukGqWsHu2xBSYoXeWIfIe7WIKKyGrqBCCabniXSMJER1DioRzV3Q17RCZ6qDvtSMcKMZEcZahBoecmYoR8igC9GvR7FhbBq7Jt7b4yVZnFsg3O6Qwxrboa1p4hqTBULRAwgFxQjJuwNd7h2E55eCSBI0r/xY4vVjnXcMW0em+E7PtCLavSIJrXsEwdwIWmHl5qm3kL98g6x8xVJVFjJzEJqVB+rxgQ0MQ9/nxXKHl6/pGcbaDjePae5zEqG8DqTMAtHSzKGyrdIGsdAEmnUdJPUihBNnQdqegjY7IDQ4oKt/ighrD4+qsiO8xKoQVlzJ6d1ykNtlvHjED+XHT8izXxB9Ph9UlemxdGyXJqAzt3NqVE9aZIXmrgVaQyU0OSWc0AIj6E0jj751n++ztYGcy4f06TMSzU0gCZmgh1IQ9+EjNs68Q2hpPVhOCdiVexAuFHJNVoGdsCu3OL1k4KKhdE5Uvv+AU70LMVtt4XAq2IFkxIzPQO8LgD1+DpZ5E0LGDbC0HIWk5IlEc+6GQs9cA8m4Cqr2TJKy53b+LdP9SRCOZ4G5JJD+l6A9brCTl2eF5AtOknJxfoza7OsJQtolmSarYuIZkKPpIAdPzctHTkMw1XOiitTuBGvoluekRXFL22i/TxXVl9k+CNaoTqC6jQsm23/+yN90DMXTlmcSq3kCoaxB1hotmcHKHxDyC74+wFslWbBJAAAAAElFTkSuQmCC" InformativeScreenshot="a800f95196cbfe4bf8f1b5bc67161755.jpg" Reference="u70FNKxx7EOHPBwkfez66Q/0snGmu3z_0irhma62dj0wg" Selector="&lt;html app='msedge.exe' htmlwindowname='{}' title='Customer Service Centre and International Trade - Endemic Disease (TB) - Gamma Lab Results - All Documents' /&gt;" Title="Customer Service Centre and International Trade - Endemic Disease (TB) - Gamma Lab Results - All Documents" Url="https://defra.sharepoint.com/teams/Team1035/Endemic%20Disease%20TB/Forms/AllItems.aspx?id=%2Fteams%2FTeam1035%2FEndemic%20Disease%20TB%2FTB%20Gamma%2C%20SLH%20%26%20Cultures%20Top%20level%2FGamma%20Lab%20Results&amp;viewid=c6562155%2D3e44%2D4227%2Dacf2%2Dd74979215a44&amp;FolderCTID=0x012000D97F36E7F91F0F42B8F7D3FDFDB0BB4B&amp;ovuser=770a2450%2D0227%2D4c62%2D90c7%2D4e38537f1102%2CRichard%2EJones%40defra%2Egov%2Euk&amp;TeamsCID=abd79367%2Df370%2D4a4f%2D81e5%2D1bb73d918e1e&amp;OR=Teams%2DHL&amp;CT=1782722022000&amp;clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI0OS8yNjA1MjkwNjExOCIsIkhhc0ZlZGVyYXRlZFVzZXIiOmZhbHNlfQ%3D%3D" Version="V1" />
+                                          <uix:TargetApp Area="0, 0, 0, 0" Selector="&lt;html app='msedge.exe' htmlwindowname='{}' url='https://defra.sharepoint.com/teams/Team1035/Endemic%20Disease%20TB/Forms/AllItems.aspx?id=%2Fteams%2FTeam1035%2FEndemic%20Disease%20TB%2FTB%20Gamma%2C%20SLH%20%26%20Cultures%20Top%20level%2FGamma%20Lab%20Results&amp;amp;viewid=c6562155%2D3e44%2D4227%2Dacf2%2Dd74979215a44&amp;amp;FolderCTID=0x012000D97F36E7F91F0F42B8F7D3FDFDB0BB4B&amp;amp;ovuser=770a2450%2D0227%2D4c62%2D90c7%2D4e38537f1102%2CRichard%2EJones%40defra%2Egov%2Euk&amp;amp;TeamsCID=abd79367%2Df370%2D4a4f%2D81e5%2D1bb73d918e1e&amp;amp;OR=Teams%2DHL&amp;amp;CT=1782722022000&amp;amp;clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI0OS8yNjA1MjkwNjExOCIsIkhhc0ZlZGVyYXRlZFVzZXIiOmZhbHNlfQ%3D%3D' /&gt;" Title="Customer Service Centre and International Trade - Endemic Disease (TB) - Gamma Lab Results - All Documents" Url="https://defra.sharepoint.com/teams/Team1035/Endemic%20Disease%20TB/Forms/AllItems.aspx?id=%2Fteams%2FTeam1035%2FEndemic%20Disease%20TB%2FTB%20Gamma%2C%20SLH%20%26%20Cultures%20Top%20level%2FGamma%20Lab%20Results&amp;viewid=c6562155%2D3e44%2D4227%2Dacf2%2Dd74979215a44&amp;FolderCTID=0x012000D97F36E7F91F0F42B8F7D3FDFDB0BB4B&amp;ovuser=770a2450%2D0227%2D4c62%2D90c7%2D4e38537f1102%2CRichard%2EJones%40defra%2Egov%2Euk&amp;TeamsCID=abd79367%2Df370%2D4a4f%2D81e5%2D1bb73d918e1e&amp;OR=Teams%2DHL&amp;CT=1782722022000&amp;clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI0OS8yNjA1MjkwNjExOCIsIkhhc0ZlZGVyYXRlZFVzZXIiOmZhbHNlfQ%3D%3D" Version="V1" />
                                         </uix:NApplicationCard.TargetApp>
                                       </uix:NApplicationCard>
-                                      <InvokeMethod DisplayName="Invoke Method" sap:VirtualizedContainerService.HintSize="450.2857142857143,162.85714285714286" sap2010:WorkflowViewState.IdRef="InvokeMethod_34" MethodName="Start">
+                                      <InvokeMethod DisplayName="Invoke Method" sap:VirtualizedContainerService.HintSize="484.57142857142856,162.28571428571428" sap2010:WorkflowViewState.IdRef="InvokeMethod_34" MethodName="Start">
                                         <InvokeMethod.TargetObject>
                                           <InArgument x:TypeArguments="sd:Stopwatch">[g_swProcessingTimer]</InArgument>
                                         </InvokeMethod.TargetObject>
@@ -2104,13 +2104,13 @@ If(dtInvalidEarTags IsNot Nothing AndAlso dtInvalidEarTags.Rows.Count &gt; 0,
                                                                     <av:Size x:Key="ShapeSize">109.71428571428571,69.71428571428571</av:Size>
                                                                   </scg:Dictionary>
                                                                 </sap:WorkflowViewStateService.ViewState>
-                                                                <Sequence DisplayName="Add Ear Tags Results" sap:VirtualizedContainerService.HintSize="109.71428571428571,69.71428571428571" sap2010:WorkflowViewState.IdRef="Sequence_201">
+                                                                <Sequence DisplayName="Add Ear Tags Results" sap:VirtualizedContainerService.HintSize="810.2857142857143,6086.857142857143" sap2010:WorkflowViewState.IdRef="Sequence_201">
                                                                   <sap:WorkflowViewStateService.ViewState>
                                                                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                       <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                                     </scg:Dictionary>
                                                                   </sap:WorkflowViewStateService.ViewState>
-                                                                  <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Edge Animal Health Portal" sap:VirtualizedContainerService.HintSize="571.4285714285714,364.57142857142856" sap2010:WorkflowViewState.IdRef="NApplicationCard_23" InteractionMode="DebuggerApi" OpenMode="Never" ScopeGuid="e959ba01-093c-4d61-8e88-b3389087eff0" Version="V2">
+                                                                  <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Edge Animal Health Portal" sap:VirtualizedContainerService.HintSize="776,364" sap2010:WorkflowViewState.IdRef="NApplicationCard_23" InteractionMode="DebuggerApi" OpenMode="Never" ScopeGuid="e959ba01-093c-4d61-8e88-b3389087eff0" Version="V2">
                                                                     <uix:NApplicationCard.Body>
                                                                       <ActivityAction x:TypeArguments="x:Object">
                                                                         <ActivityAction.Argument>
@@ -2182,19 +2182,19 @@ If(dtInvalidEarTags IsNot Nothing AndAlso dtInvalidEarTags.Rows.Count &gt; 0,
                                                                       <uix:TargetApp Area="0, 0, 1250, 998" BrowserType="Edge" ContentHash="nRv21oke7020OmmyT2QlsQ" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAGdYAABnWARjRyu0AAAHRSURBVFhHxZaxSgNBEIYtfCQfwcewFCufQlKKDyApxUJSipWPEKzEKlgFCzks5LCQw/X+gzn/zP57d242pPgIZGfn/3dmdpOD5qcJ+2RnBuqvKtw/zML8+qhn+TSP4oobWL8tN0SZxd15FF/MwJCwcXN7Eu0rZkAJetASv6+IASWmKD4Dquy+zxC1NcTzGviXgep9FerPdVi9PnafLKzKC/gmqPVhA991B5zjJClS4gCDl2VgTDQFqmQ5nl8WvXjKZGygPTGCVXKUvvpo29A+Mqdnh+Hy6ljGAeQx8dTpwYYBlcjgOAjDwOziLzFmguO59H4/0xvAqTiBhzdBHPiyouQWP+X0oDfAYilwSsSaAXWtuO+Aq6QYbYGaBzYAvKhhcYB1mHgIW7ygx5JynxmYZnGAfUpLGvAD5bGkyoD94LA4SLVCGjDs1UsZAGYCcbzXbgrTPWwUAwYNpIgSixhlALPi47IM+B776wiUAXzn47IMYPJ9ch/j1w0fl2UAqOT8Lqh14Gcl24C6alPwj1e2AaAExihqIKcKPsdWBjrau62EFPZIMdsbaLH/B2P48oMiBgwlyqg9RQ2gHSizEgdqT1kDhB9QVX6wMwNT2bOBJvwC0o2wcOOt5BMAAAAASUVORK5CYII=" InformativeScreenshot="d74bb9f88ef7736e8f96b6dbd2bdf593.jpg" Reference="u70FNKxx7EOHPBwkfez66Q/H2etQC9NGUymkArqFofkgw" Selector="&lt;html app='msedge.exe' title='Animal Health Portal' /&gt;" Title="t2.services.demeter.zeus.gsi.gov.uk/prweb/PRWebLDAP3/app/AnimalHealth/E0f4wlAkcclA3PWutqEKfwQm_7vfKPJV*/!TABTHREAD1?pyActivity=%40baseclass.pzProcessURLInWindow&amp;pyPreActivity=AH-Work-.appShowNote&amp;target=popup&amp;portalThreadName=STANDARD&amp;portalName=BackOfficePortal&amp;eventSrcSection=AH-.notesListSummary&amp;pzHarnessID=HID593D921BB2C9ECCF7DC4C55BDE9B58DF" Url="[g_Config(&quot;SAM URL&quot;).ToString]" Version="V1" />
                                                                     </uix:NApplicationCard.TargetApp>
                                                                   </uix:NApplicationCard>
-                                                                  <uix:NApplicationCard AttachMode="SingleWindow" DisplayName="Add Eartag Results" sap:VirtualizedContainerService.HintSize="571.4285714285714,2058.285714285714" sap2010:WorkflowViewState.IdRef="NApplicationCard_24" InteractionMode="Simulate" OpenMode="Never" ScopeGuid="3b419811-40de-4043-8935-02188b14afd3" Version="V2">
+                                                                  <uix:NApplicationCard AttachMode="SingleWindow" DisplayName="Add Eartag Results" sap:VirtualizedContainerService.HintSize="776,5112.571428571428" sap2010:WorkflowViewState.IdRef="NApplicationCard_24" InteractionMode="Simulate" OpenMode="Never" ScopeGuid="3b419811-40de-4043-8935-02188b14afd3" Version="V2">
                                                                     <uix:NApplicationCard.Body>
                                                                       <ActivityAction x:TypeArguments="x:Object">
                                                                         <ActivityAction.Argument>
                                                                           <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
                                                                         </ActivityAction.Argument>
-                                                                        <Sequence sap:VirtualizedContainerService.HintSize="537.1428571428571,1806.2857142857142" sap2010:WorkflowViewState.IdRef="Sequence_330">
+                                                                        <Sequence sap:VirtualizedContainerService.HintSize="741.7142857142857,4861.142857142857" sap2010:WorkflowViewState.IdRef="Sequence_330">
                                                                           <sap:WorkflowViewStateService.ViewState>
                                                                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                                             </scg:Dictionary>
                                                                           </sap:WorkflowViewStateService.ViewState>
-                                                                          <Sequence DisplayName="Add Eartag Results (First Pass)" sap:VirtualizedContainerService.HintSize="502.85714285714283,1693.7142857142858" sap2010:WorkflowViewState.IdRef="Sequence_269">
+                                                                          <Sequence DisplayName="Add Eartag Results (First Pass)" sap:VirtualizedContainerService.HintSize="707.4285714285714,4748.571428571428" sap2010:WorkflowViewState.IdRef="Sequence_269">
                                                                             <Sequence.Variables>
                                                                               <Variable x:TypeArguments="x:Int32" Name="intRowNumber" />
                                                                               <Variable x:TypeArguments="sd1:DataTable" Default="[New System.Data.DataTable]" Name="ExtractDataTable" />
@@ -2205,12 +2205,12 @@ If(dtInvalidEarTags IsNot Nothing AndAlso dtInvalidEarTags.Rows.Count &gt; 0,
                                                                                 <x:Boolean x:Key="IsPinned">False</x:Boolean>
                                                                               </scg:Dictionary>
                                                                             </sap:WorkflowViewStateService.ViewState>
-                                                                            <uix:NExtractData AppendResults="False" ContinueOnError="True" DataTable="[dtExtractedResults]" DisplayName="Extract Table Data" ExtractDataSettings="&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Table' AddCvHeader='true' IsScrollEnabled='false'&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column-0' ReferenceIdx='0' Name='Column-0' IsDeleted='true'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='OAI' ReferenceIdx='1' Name='OAI'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='OAI Url' ReferenceIdx='2' Name='OAI Url' IsDeleted='true'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Date Of Birth' ReferenceIdx='3' Name='Date Of Birth' IsDeleted='true'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Under Six Months' ReferenceIdx='4' Name='Under Six Months' IsDeleted='true'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Sex' ReferenceIdx='5' Name='Sex' IsDeleted='true'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Sampling Date' ReferenceIdx='6' Name='Sampling Date' IsDeleted='true'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Test Type' ReferenceIdx='7' Name='Test Type' IsDeleted='true'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Test Result' ReferenceIdx='8' Name='Test Result'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&lt;/Table&gt;" ExtractMetadata="&lt;extract-table get_columns_name='1' get_empty_columns='1' columns_name_source='Longest'&gt;&lt;column name='Column-0' attr='fulltext' /&gt;&lt;column name='OAI' attr='fulltext' name2='OAI Url' attr2='href' /&gt;&lt;column name='Date Of Birth' attr='fulltext' /&gt;&lt;column name='Under Six Months' attr='fulltext' /&gt;&lt;column name='Sex' attr='fulltext' /&gt;&lt;column name='Sampling Date' attr='fulltext' /&gt;&lt;column name='Test Type' attr='fulltext' /&gt;&lt;column name='Test Result' attr='fulltext' /&gt;&lt;/extract-table&gt;" sap:VirtualizedContainerService.HintSize="468.57142857142856,191.42857142857142" sap2010:WorkflowViewState.IdRef="NExtractData_6" LimitExtractionTo="None" MaximumResults="0" ScopeIdentifier="3b419811-40de-4043-8935-02188b14afd3" Version="V4">
+                                                                            <uix:NExtractData AppendResults="False" ContinueOnError="True" DataTable="[dtExtractedResults]" DisplayName="Extract Table Data" ExtractDataSettings="&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Table' AddCvHeader='true' IsScrollEnabled='false'&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column-0' ReferenceIdx='0' Name='Column-0' IsDeleted='true'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='OAI' ReferenceIdx='1' Name='OAI'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='OAI Url' ReferenceIdx='2' Name='OAI Url' IsDeleted='true'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Date Of Birth' ReferenceIdx='3' Name='Date Of Birth' IsDeleted='true'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Under Six Months' ReferenceIdx='4' Name='Under Six Months' IsDeleted='true'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Sex' ReferenceIdx='5' Name='Sex' IsDeleted='true'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Sampling Date' ReferenceIdx='6' Name='Sampling Date' IsDeleted='true'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Test Type' ReferenceIdx='7' Name='Test Type' IsDeleted='true'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Test Result' ReferenceIdx='8' Name='Test Result'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&lt;/Table&gt;" ExtractMetadata="&lt;extract-table get_columns_name='1' get_empty_columns='1' columns_name_source='Longest'&gt;&lt;column name='Column-0' attr='fulltext' /&gt;&lt;column name='OAI' attr='fulltext' name2='OAI Url' attr2='href' /&gt;&lt;column name='Date Of Birth' attr='fulltext' /&gt;&lt;column name='Under Six Months' attr='fulltext' /&gt;&lt;column name='Sex' attr='fulltext' /&gt;&lt;column name='Sampling Date' attr='fulltext' /&gt;&lt;column name='Test Type' attr='fulltext' /&gt;&lt;column name='Test Result' attr='fulltext' /&gt;&lt;/extract-table&gt;" sap:VirtualizedContainerService.HintSize="673.1428571428571,190.85714285714286" sap2010:WorkflowViewState.IdRef="NExtractData_6" LimitExtractionTo="None" MaximumResults="0" ScopeIdentifier="3b419811-40de-4043-8935-02188b14afd3" Version="V4">
                                                                               <uix:NExtractData.Target>
                                                                                 <uix:TargetAnchorable BrowserURL="http://t2.services.demeter.zeus.gsi.gov.uk/prweb/PRWebLDAP3/app/AnimalHealth/E0f4wlAkcclA3PWutqEKfwQm_7vfKPJV*/!STANDARD" DesignTimeRectangle="70, 1216, 1486, 6647" DesignTimeScaleFactor="1.75" FullSelectorArgument="&lt;webctrl name='PegaGadget*Ifr' tag='IFRAME' idx='2' /&gt;&lt;webctrl id='ViewTable' tableRow='1' tag='TABLE' idx='1' /&gt;" Guid="66e53ce0-b165-43da-8689-a6c9d32df880" InformativeScreenshot="3cafea27fdca0fbc86937599eb97883f.png" ScopeSelectorArgument="&lt;html app='msedge.exe' htmlwindowname='Composite_H*' title='Animal Health Portal' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive" />
                                                                               </uix:NExtractData.Target>
                                                                             </uix:NExtractData>
-                                                                            <Assign DisplayName="Assign intRowNumber to 0" sap:VirtualizedContainerService.HintSize="468.57142857142856,117.14285714285714" sap2010:WorkflowViewState.IdRef="Assign_119">
+                                                                            <Assign DisplayName="Assign intRowNumber to 0" sap:VirtualizedContainerService.HintSize="673.1428571428571,176.57142857142858" sap2010:WorkflowViewState.IdRef="Assign_119">
                                                                               <Assign.To>
                                                                                 <OutArgument x:TypeArguments="x:Int32">[intRowNumber]</OutArgument>
                                                                               </Assign.To>
@@ -2218,7 +2218,7 @@ If(dtInvalidEarTags IsNot Nothing AndAlso dtInvalidEarTags.Rows.Count &gt; 0,
                                                                                 <InArgument x:TypeArguments="x:Int32">1</InArgument>
                                                                               </Assign.Value>
                                                                             </Assign>
-                                                                            <Sequence DisplayName="Positive Eartags" sap:VirtualizedContainerService.HintSize="468.57142857142856,57.142857142857146" sap2010:WorkflowViewState.IdRef="Sequence_278">
+                                                                            <Sequence DisplayName="Positive Eartags" sap:VirtualizedContainerService.HintSize="673.1428571428571,57.142857142857146" sap2010:WorkflowViewState.IdRef="Sequence_278">
                                                                               <sap:WorkflowViewStateService.ViewState>
                                                                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                                   <x:Boolean x:Key="IsExpanded">False</x:Boolean>
@@ -2414,135 +2414,222 @@ If(dtInvalidEarTags IsNot Nothing AndAlso dtInvalidEarTags.Rows.Count &gt; 0,
                                                                                 </TryCatch.Catches>
                                                                               </TryCatch>
                                                                             </Sequence>
-                                                                            <Assign DisplayName="Assign intRowNumber to 0" sap:VirtualizedContainerService.HintSize="468.57142857142856,117.14285714285714" sap2010:WorkflowViewState.IdRef="Assign_122">
-                                                                              <Assign.To>
-                                                                                <OutArgument x:TypeArguments="x:Int32">[intRowNumber]</OutArgument>
-                                                                              </Assign.To>
-                                                                              <Assign.Value>
-                                                                                <InArgument x:TypeArguments="x:Int32">1</InArgument>
-                                                                              </Assign.Value>
-                                                                            </Assign>
-                                                                            <Sequence DisplayName="Negative Eartags" sap:VirtualizedContainerService.HintSize="468.57142857142856,774.8571428571429" sap2010:WorkflowViewState.IdRef="Sequence_283">
+                                                                            <Sequence DisplayName="Negative Eartags" sap:VirtualizedContainerService.HintSize="596.5714285714286,5213.142857142857" sap2010:WorkflowViewState.IdRef="Sequence_283">
+                                                                              <Sequence.Variables>
+                                                                                <Variable x:TypeArguments="x:String" Name="strFailureStage" />
+                                                                                <Variable x:TypeArguments="x:String" Name="strCurrentEarTag" />
+                                                                                <Variable x:TypeArguments="scg:List(x:String)" Name="remainingNegativeTags" />
+                                                                              </Sequence.Variables>
                                                                               <sap:WorkflowViewStateService.ViewState>
                                                                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                                                   <x:Boolean x:Key="IsPinned">False</x:Boolean>
                                                                                 </scg:Dictionary>
                                                                               </sap:WorkflowViewStateService.ViewState>
-                                                                              <TryCatch DisplayName="Attempt to update results" sap:VirtualizedContainerService.HintSize="434.2857142857143,680.5714285714286" sap2010:WorkflowViewState.IdRef="TryCatch_7">
+                                                                              <Assign DisplayName="Assign intRowNumber to 0" sap:VirtualizedContainerService.HintSize="562.2857142857143,176.57142857142858" sap2010:WorkflowViewState.IdRef="Assign_122">
+                                                                                <Assign.To>
+                                                                                  <OutArgument x:TypeArguments="x:Int32">[intRowNumber]</OutArgument>
+                                                                                </Assign.To>
+                                                                                <Assign.Value>
+                                                                                  <InArgument x:TypeArguments="x:Int32">1</InArgument>
+                                                                                </Assign.Value>
+                                                                              </Assign>
+                                                                              <ui:MultipleAssign DisplayName="Multiple Assign" sap:VirtualizedContainerService.HintSize="562.2857142857143,211.42857142857142" sap2010:WorkflowViewState.IdRef="MultipleAssign_8">
+                                                                                <ui:MultipleAssign.AssignOperations>
+                                                                                  <scg:List x:TypeArguments="ui:AssignOperation" Capacity="4">
+                                                                                    <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_32">
+                                                                                      <ui:AssignOperation.To>
+                                                                                        <OutArgument x:TypeArguments="x:String">[strFailureStage]</OutArgument>
+                                                                                      </ui:AssignOperation.To>
+                                                                                      <ui:AssignOperation.Value>
+                                                                                        <InArgument x:TypeArguments="x:String">[String.Empty]</InArgument>
+                                                                                      </ui:AssignOperation.Value>
+                                                                                    </ui:AssignOperation>
+                                                                                    <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_33">
+                                                                                      <ui:AssignOperation.To>
+                                                                                        <OutArgument x:TypeArguments="x:String">[strCurrentEarTag]</OutArgument>
+                                                                                      </ui:AssignOperation.To>
+                                                                                      <ui:AssignOperation.Value>
+                                                                                        <InArgument x:TypeArguments="x:String">[String.Empty]</InArgument>
+                                                                                      </ui:AssignOperation.Value>
+                                                                                    </ui:AssignOperation>
+                                                                                    <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_34">
+                                                                                      <ui:AssignOperation.To>
+                                                                                        <OutArgument x:TypeArguments="scg:List(x:String)">[remainingNegativeTags]</OutArgument>
+                                                                                      </ui:AssignOperation.To>
+                                                                                      <ui:AssignOperation.Value>
+                                                                                        <InArgument x:TypeArguments="scg:List(x:String)">[New List(Of String)]</InArgument>
+                                                                                      </ui:AssignOperation.Value>
+                                                                                    </ui:AssignOperation>
+                                                                                  </scg:List>
+                                                                                </ui:MultipleAssign.AssignOperations>
+                                                                              </ui:MultipleAssign>
+                                                                              <TryCatch DisplayName="Attempt to update results" sap:VirtualizedContainerService.HintSize="562.2857142857143,4765.142857142857" sap2010:WorkflowViewState.IdRef="TryCatch_7">
+                                                                                <sap:WorkflowViewStateService.ViewState>
+                                                                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                                                  </scg:Dictionary>
+                                                                                </sap:WorkflowViewStateService.ViewState>
                                                                                 <TryCatch.Try>
-                                                                                  <ui:RetryScope DisplayName="Retry Scope" sap:VirtualizedContainerService.HintSize="458.2857142857143,670.8571428571429" sap2010:WorkflowViewState.IdRef="RetryScope_2" NumberOfRetries="1" RetryInterval="00:00:02">
-                                                                                    <ui:RetryScope.ActivityBody>
-                                                                                      <ActivityAction>
-                                                                                        <Sequence DisplayName="Action" sap:VirtualizedContainerService.HintSize="416,490.85714285714283" sap2010:WorkflowViewState.IdRef="Sequence_375">
+                                                                                  <Sequence DisplayName="Try" sap:VirtualizedContainerService.HintSize="560,3002.285714285714" sap2010:WorkflowViewState.IdRef="Sequence_436">
+                                                                                    <sap:WorkflowViewStateService.ViewState>
+                                                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                                      </scg:Dictionary>
+                                                                                    </sap:WorkflowViewStateService.ViewState>
+                                                                                    <If Condition="[dtNegativeEarTags.RowCount &gt; 0]" DisplayName="Are there Negative Eartags on the report?" sap:VirtualizedContainerService.HintSize="525.7142857142857,2942.285714285714" sap2010:WorkflowViewState.IdRef="If_30">
+                                                                                      <sap:WorkflowViewStateService.ViewState>
+                                                                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                                                        </scg:Dictionary>
+                                                                                      </sap:WorkflowViewStateService.ViewState>
+                                                                                      <If.Then>
+                                                                                        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="523.4285714285714,2720.5714285714284" sap2010:WorkflowViewState.IdRef="Sequence_271">
+                                                                                          <Sequence.Variables>
+                                                                                            <Variable x:TypeArguments="scg:HashSet(x:String)" Name="negativeTagSet" />
+                                                                                          </Sequence.Variables>
                                                                                           <sap:WorkflowViewStateService.ViewState>
                                                                                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                                               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                                                             </scg:Dictionary>
                                                                                           </sap:WorkflowViewStateService.ViewState>
-                                                                                          <If Condition="[dtNegativeEarTags.RowCount &gt; 0]" DisplayName="Are there Negative Eartags on the report?" sap:VirtualizedContainerService.HintSize="381.7142857142857,57.142857142857146" sap2010:WorkflowViewState.IdRef="If_30">
+                                                                                          <Assign DisplayName="Assign NegativeagSet" sap:VirtualizedContainerService.HintSize="489.14285714285717,176.57142857142858" sap2010:WorkflowViewState.IdRef="Assign_123">
+                                                                                            <Assign.To>
+                                                                                              <OutArgument x:TypeArguments="scg:HashSet(x:String)">[negativeTagSet]</OutArgument>
+                                                                                            </Assign.To>
+                                                                                            <Assign.Value>
+                                                                                              <InArgument x:TypeArguments="scg:HashSet(x:String)" xml:space="preserve">[New HashSet(Of String)(
+    dtNegativeEarTags.AsEnumerable().
+        Select(Function(r) r("EarTag").ToString.Trim),
+    StringComparer.OrdinalIgnoreCase
+)]</InArgument>
+                                                                                            </Assign.Value>
                                                                                             <sap:WorkflowViewStateService.ViewState>
                                                                                               <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                                                                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
                                                                                                 <x:Boolean x:Key="IsPinned">False</x:Boolean>
                                                                                               </scg:Dictionary>
                                                                                             </sap:WorkflowViewStateService.ViewState>
-                                                                                            <If.Then>
-                                                                                              <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="553.1428571428571,1042.2857142857142" sap2010:WorkflowViewState.IdRef="Sequence_271">
-                                                                                                <Sequence.Variables>
-                                                                                                  <Variable x:TypeArguments="scg:HashSet(x:String)" Name="negativeTagSet" />
-                                                                                                </Sequence.Variables>
-                                                                                                <sap:WorkflowViewStateService.ViewState>
-                                                                                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                                                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                                                                                  </scg:Dictionary>
-                                                                                                </sap:WorkflowViewStateService.ViewState>
-                                                                                                <Assign DisplayName="Assign NegativeagSet" sap:VirtualizedContainerService.HintSize="518.8571428571429,117.14285714285714" sap2010:WorkflowViewState.IdRef="Assign_123">
-                                                                                                  <Assign.To>
-                                                                                                    <OutArgument x:TypeArguments="scg:HashSet(x:String)">[negativeTagSet]</OutArgument>
-                                                                                                  </Assign.To>
-                                                                                                  <Assign.Value>
-                                                                                                    <InArgument x:TypeArguments="scg:HashSet(x:String)">[New HashSet(Of String)(dtNegativeEarTags.AsEnumerable().Select(Function(r) r("EarTag").ToString()))]</InArgument>
-                                                                                                  </Assign.Value>
+                                                                                          </Assign>
+                                                                                          <Assign DisplayName="Assign remainingNegativeTags" sap:VirtualizedContainerService.HintSize="489.14285714285717,176.57142857142858" sap2010:WorkflowViewState.IdRef="Assign_228">
+                                                                                            <Assign.To>
+                                                                                              <OutArgument x:TypeArguments="scg:List(x:String)">[remainingNegativeTags]</OutArgument>
+                                                                                            </Assign.To>
+                                                                                            <Assign.Value>
+                                                                                              <InArgument x:TypeArguments="scg:List(x:String)" xml:space="preserve">[dtExtractedResults.AsEnumerable().
+    Where(Function(r) negativeTagSet.Contains(r("OAI").ToString.Trim)).
+    Select(Function(r) r("OAI").ToString.Trim).
+    Distinct().
+    ToList()]</InArgument>
+                                                                                            </Assign.Value>
+                                                                                          </Assign>
+                                                                                          <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[dtExtractedResults]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="489.14285714285717,1405.142857142857" sap2010:WorkflowViewState.IdRef="ForEachRow_15">
+                                                                                            <ui:ForEachRow.Body>
+                                                                                              <ActivityAction x:TypeArguments="sd1:DataRow">
+                                                                                                <ActivityAction.Argument>
+                                                                                                  <DelegateInArgument x:TypeArguments="sd1:DataRow" Name="CurrentRow" />
+                                                                                                </ActivityAction.Argument>
+                                                                                                <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="486.85714285714283,1221.7142857142858" sap2010:WorkflowViewState.IdRef="Sequence_281">
                                                                                                   <sap:WorkflowViewStateService.ViewState>
                                                                                                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                                                                       <x:Boolean x:Key="IsPinned">False</x:Boolean>
                                                                                                     </scg:Dictionary>
                                                                                                   </sap:WorkflowViewStateService.ViewState>
-                                                                                                </Assign>
-                                                                                                <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[dtExtractedResults]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="518.8571428571429,865.1428571428571" sap2010:WorkflowViewState.IdRef="ForEachRow_15">
-                                                                                                  <ui:ForEachRow.Body>
-                                                                                                    <ActivityAction x:TypeArguments="sd1:DataRow">
-                                                                                                      <ActivityAction.Argument>
-                                                                                                        <DelegateInArgument x:TypeArguments="sd1:DataRow" Name="CurrentRow" />
-                                                                                                      </ActivityAction.Argument>
-                                                                                                      <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="484.57142857142856,673.7142857142857" sap2010:WorkflowViewState.IdRef="Sequence_281">
+                                                                                                  <Assign DisplayName="Assign intRowNumber + 1" sap:VirtualizedContainerService.HintSize="452.57142857142856,176.57142857142858" sap2010:WorkflowViewState.IdRef="Assign_124">
+                                                                                                    <Assign.To>
+                                                                                                      <OutArgument x:TypeArguments="x:Int32">[intRowNumber]</OutArgument>
+                                                                                                    </Assign.To>
+                                                                                                    <Assign.Value>
+                                                                                                      <InArgument x:TypeArguments="x:Int32">[intRowNumber + 1]</InArgument>
+                                                                                                    </Assign.Value>
+                                                                                                    <sap:WorkflowViewStateService.ViewState>
+                                                                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                                                                      </scg:Dictionary>
+                                                                                                    </sap:WorkflowViewStateService.ViewState>
+                                                                                                  </Assign>
+                                                                                                  <If Condition="[negativeTagSet.Contains(CurrentRow(&quot;OAI&quot;).ToString.Trim)]" DisplayName="If negativeTagSet.Contains(CurrentRow(&quot;OAI&quot;).ToString)" sap:VirtualizedContainerService.HintSize="452.57142857142856,985.1428571428571" sap2010:WorkflowViewState.IdRef="If_29">
+                                                                                                    <sap:WorkflowViewStateService.ViewState>
+                                                                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                                                                      </scg:Dictionary>
+                                                                                                    </sap:WorkflowViewStateService.ViewState>
+                                                                                                    <If.Then>
+                                                                                                      <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450.2857142857143,763.4285714285714" sap2010:WorkflowViewState.IdRef="Sequence_279">
                                                                                                         <sap:WorkflowViewStateService.ViewState>
                                                                                                           <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                                                             <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                                                                           </scg:Dictionary>
                                                                                                         </sap:WorkflowViewStateService.ViewState>
-                                                                                                        <Assign DisplayName="Assign intRowNumber + 1" sap:VirtualizedContainerService.HintSize="450.2857142857143,117.14285714285714" sap2010:WorkflowViewState.IdRef="Assign_124">
+                                                                                                        <Assign DisplayName="Assign strCurre" sap:VirtualizedContainerService.HintSize="416,176.57142857142858" sap2010:WorkflowViewState.IdRef="Assign_229">
                                                                                                           <Assign.To>
-                                                                                                            <OutArgument x:TypeArguments="x:Int32">[intRowNumber]</OutArgument>
+                                                                                                            <OutArgument x:TypeArguments="x:String">[strCurrentEarTag]</OutArgument>
                                                                                                           </Assign.To>
                                                                                                           <Assign.Value>
-                                                                                                            <InArgument x:TypeArguments="x:Int32">[intRowNumber + 1]</InArgument>
+                                                                                                            <InArgument x:TypeArguments="x:String">[CurrentRow("OAI").ToString.Trim]</InArgument>
                                                                                                           </Assign.Value>
-                                                                                                          <sap:WorkflowViewStateService.ViewState>
-                                                                                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                                                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
-                                                                                                            </scg:Dictionary>
-                                                                                                          </sap:WorkflowViewStateService.ViewState>
                                                                                                         </Assign>
-                                                                                                        <If Condition="[negativeTagSet.Contains(CurrentRow(&quot;OAI&quot;).ToString)]" DisplayName="If negativeTagSet.Contains(CurrentRow(&quot;OAI&quot;).ToString)" sap:VirtualizedContainerService.HintSize="450.2857142857143,496.57142857142856" sap2010:WorkflowViewState.IdRef="If_29">
-                                                                                                          <sap:WorkflowViewStateService.ViewState>
-                                                                                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                                                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                                                                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
-                                                                                                            </scg:Dictionary>
-                                                                                                          </sap:WorkflowViewStateService.ViewState>
-                                                                                                          <If.Then>
-                                                                                                            <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="416,242.28571428571428" sap2010:WorkflowViewState.IdRef="Sequence_279">
-                                                                                                              <sap:WorkflowViewStateService.ViewState>
-                                                                                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                                                                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                                                                                                </scg:Dictionary>
-                                                                                                              </sap:WorkflowViewStateService.ViewState>
-                                                                                                              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click Checkbox (Negative)" sap:VirtualizedContainerService.HintSize="381.7142857142857,182.28571428571428" sap2010:WorkflowViewState.IdRef="NClick_106" InteractionMode="WindowMessages" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="3b419811-40de-4043-8935-02188b14afd3" Version="V4">
-                                                                                                                <uix:NClick.Target>
-                                                                                                                  <uix:TargetAnchorable BrowserURL="t2.services.demeter.zeus.gsi.gov.uk/prweb/PRWebLDAP3/app/AnimalHealth/E0f4wlAkcclA3PWutqEKfwQm_7vfKPJV*/!STANDARD" CVScreenId="2691b7dd-6697-4cf5-9076-7d5fac184e0c" ContentHash="J67K5lfPN0i9J3mVT1shUg" CvElementArea="71, 1266, 44, 41" CvType="CheckBox" DesignTimeRectangle="76, 1268, 37, 37" DesignTimeScaleFactor="1.75" ElementType="CheckBox" FullSelectorArgument="[string.Format(&quot;&lt;webctrl id='PegaGadget1Ifr' tag='IFRAME' /&gt;&lt;webctrl id='ViewTable' tag='TABLE' /&gt;&lt;webctrl tableRow='{0}' tag='INPUT' type='checkbox' /&gt;&quot;, intRowNumber)]" Guid="4c6c776e-40bc-4bc0-8a8c-7458622871fc" InformativeScreenshot="9f1393049ee7abd637872ba76f5c2643.png" IsResponsive="True" Reference="u70FNKxx7EOHPBwkfez66Q/446CqdU9RkqKWZfGFN8OlA" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Animal Health Portal' /&gt;" SearchSteps="Selector, CV" Version="V4" Visibility="Interactive" />
-                                                                                                                </uix:NClick.Target>
-                                                                                                              </uix:NClick>
-                                                                                                            </Sequence>
-                                                                                                          </If.Then>
-                                                                                                          <If.Else>
-                                                                                                            <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,90.85714285714286" sap2010:WorkflowViewState.IdRef="Sequence_280">
-                                                                                                              <sap:WorkflowViewStateService.ViewState>
-                                                                                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                                                                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                                                                                                </scg:Dictionary>
-                                                                                                              </sap:WorkflowViewStateService.ViewState>
-                                                                                                            </Sequence>
-                                                                                                          </If.Else>
-                                                                                                        </If>
+                                                                                                        <Assign DisplayName="Assign strFailureStage" sap:VirtualizedContainerService.HintSize="416,176.57142857142858" sap2010:WorkflowViewState.IdRef="Assign_230">
+                                                                                                          <Assign.To>
+                                                                                                            <OutArgument x:TypeArguments="x:String">[strFailureStage]</OutArgument>
+                                                                                                          </Assign.To>
+                                                                                                          <Assign.Value>
+                                                                                                            <InArgument x:TypeArguments="x:String">["Checkbox"]</InArgument>
+                                                                                                          </Assign.Value>
+                                                                                                        </Assign>
+                                                                                                        <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click Checkbox (Negative)" sap:VirtualizedContainerService.HintSize="416,190.85714285714286" sap2010:WorkflowViewState.IdRef="NClick_106" InteractionMode="WindowMessages" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="3b419811-40de-4043-8935-02188b14afd3" Version="V4">
+                                                                                                          <uix:NClick.Target>
+                                                                                                            <uix:TargetAnchorable BrowserURL="t2.services.demeter.zeus.gsi.gov.uk/prweb/PRWebLDAP3/app/AnimalHealth/E0f4wlAkcclA3PWutqEKfwQm_7vfKPJV*/!STANDARD" CVScreenId="2691b7dd-6697-4cf5-9076-7d5fac184e0c" ContentHash="J67K5lfPN0i9J3mVT1shUg" CvElementArea="71, 1266, 44, 41" CvType="CheckBox" DesignTimeRectangle="76, 1268, 37, 37" DesignTimeScaleFactor="1.75" ElementType="CheckBox" FullSelectorArgument="[string.Format(&quot;&lt;webctrl id='PegaGadget1Ifr' tag='IFRAME' /&gt;&lt;webctrl id='ViewTable' tag='TABLE' /&gt;&lt;webctrl tableRow='{0}' tag='INPUT' type='checkbox' /&gt;&quot;, intRowNumber)]" Guid="4c6c776e-40bc-4bc0-8a8c-7458622871fc" InformativeScreenshot="9f1393049ee7abd637872ba76f5c2643.png" IsResponsive="True" Reference="u70FNKxx7EOHPBwkfez66Q/446CqdU9RkqKWZfGFN8OlA" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Animal Health Portal' /&gt;" SearchSteps="Selector, CV" Version="V4" Visibility="Interactive" />
+                                                                                                          </uix:NClick.Target>
+                                                                                                        </uix:NClick>
+                                                                                                        <InvokeMethod DisplayName="remove that ear tag from the remaining list" sap:VirtualizedContainerService.HintSize="416,159.42857142857142" sap2010:WorkflowViewState.IdRef="InvokeMethod_104" MethodName="Remove">
+                                                                                                          <InvokeMethod.TargetObject>
+                                                                                                            <InArgument x:TypeArguments="scg:List(x:String)">[remainingNegativeTags]</InArgument>
+                                                                                                          </InvokeMethod.TargetObject>
+                                                                                                          <InArgument x:TypeArguments="x:String">[strCurrentEarTag]</InArgument>
+                                                                                                        </InvokeMethod>
                                                                                                       </Sequence>
-                                                                                                    </ActivityAction>
-                                                                                                  </ui:ForEachRow.Body>
-                                                                                                </ui:ForEachRow>
-                                                                                              </Sequence>
-                                                                                            </If.Then>
-                                                                                            <If.Else>
-                                                                                              <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="553.1428571428571,90.85714285714286" sap2010:WorkflowViewState.IdRef="Sequence_282">
-                                                                                                <sap:WorkflowViewStateService.ViewState>
-                                                                                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                                                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                                                                                  </scg:Dictionary>
-                                                                                                </sap:WorkflowViewStateService.ViewState>
-                                                                                              </Sequence>
-                                                                                            </If.Else>
-                                                                                          </If>
-                                                                                          <uix:NSelectItem DisplayName="Select Negative" sap:VirtualizedContainerService.HintSize="381.7142857142857,191.42857142857142" sap2010:WorkflowViewState.IdRef="NSelectItem_50" Item="Negative" ScopeIdentifier="3b419811-40de-4043-8935-02188b14afd3" Version="V4">
+                                                                                                    </If.Then>
+                                                                                                    <If.Else>
+                                                                                                      <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450.2857142857143,90.85714285714286" sap2010:WorkflowViewState.IdRef="Sequence_280">
+                                                                                                        <sap:WorkflowViewStateService.ViewState>
+                                                                                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                                                          </scg:Dictionary>
+                                                                                                        </sap:WorkflowViewStateService.ViewState>
+                                                                                                      </Sequence>
+                                                                                                    </If.Else>
+                                                                                                  </If>
+                                                                                                </Sequence>
+                                                                                              </ActivityAction>
+                                                                                            </ui:ForEachRow.Body>
+                                                                                            <sap:WorkflowViewStateService.ViewState>
+                                                                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                                                              </scg:Dictionary>
+                                                                                            </sap:WorkflowViewStateService.ViewState>
+                                                                                          </ui:ForEachRow>
+                                                                                          <Assign DisplayName="Assign strCurrentEarTag  to empty" sap:VirtualizedContainerService.HintSize="489.14285714285717,176.57142857142858" sap2010:WorkflowViewState.IdRef="Assign_231">
+                                                                                            <Assign.To>
+                                                                                              <OutArgument x:TypeArguments="x:String">[strCurrentEarTag]</OutArgument>
+                                                                                            </Assign.To>
+                                                                                            <Assign.Value>
+                                                                                              <InArgument x:TypeArguments="x:String">[String.Empty]</InArgument>
+                                                                                            </Assign.Value>
+                                                                                          </Assign>
+                                                                                          <Assign DisplayName="Assign strFailureStage (Dropdown)" sap:VirtualizedContainerService.HintSize="489.14285714285717,176.57142857142858" sap2010:WorkflowViewState.IdRef="Assign_232">
+                                                                                            <Assign.To>
+                                                                                              <OutArgument x:TypeArguments="x:String">[strFailureStage]</OutArgument>
+                                                                                            </Assign.To>
+                                                                                            <Assign.Value>
+                                                                                              <InArgument x:TypeArguments="x:String">["SelectResult"]</InArgument>
+                                                                                            </Assign.Value>
+                                                                                          </Assign>
+                                                                                          <uix:NSelectItem DisplayName="Select Negative" sap:VirtualizedContainerService.HintSize="489.14285714285717,190.85714285714286" sap2010:WorkflowViewState.IdRef="NSelectItem_50" Item="Negative" ScopeIdentifier="3b419811-40de-4043-8935-02188b14afd3" Version="V4">
                                                                                             <uix:NSelectItem.Items>
                                                                                               <scg:List x:TypeArguments="x:String" Capacity="5">
                                                                                                 <x:String>Please Select...</x:String>
@@ -2568,7 +2655,15 @@ If(dtInvalidEarTags IsNot Nothing AndAlso dtInvalidEarTags.Rows.Count &gt; 0,
                                                                                               </scg:Dictionary>
                                                                                             </sap:WorkflowViewStateService.ViewState>
                                                                                           </uix:NSelectItem>
-                                                                                          <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Update Test Result'" sap:VirtualizedContainerService.HintSize="381.7142857142857,182.28571428571428" sap2010:WorkflowViewState.IdRef="NClick_120" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="3b419811-40de-4043-8935-02188b14afd3" Version="V4">
+                                                                                          <Assign DisplayName="Assign strFailureStage  (Click)" sap:VirtualizedContainerService.HintSize="489.14285714285717,176.57142857142858" sap2010:WorkflowViewState.IdRef="Assign_233">
+                                                                                            <Assign.To>
+                                                                                              <OutArgument x:TypeArguments="x:String">[strFailureStage]</OutArgument>
+                                                                                            </Assign.To>
+                                                                                            <Assign.Value>
+                                                                                              <InArgument x:TypeArguments="x:String">["UpdateResult"]</InArgument>
+                                                                                            </Assign.Value>
+                                                                                          </Assign>
+                                                                                          <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Update Test Result'" sap:VirtualizedContainerService.HintSize="489.14285714285717,181.71428571428572" sap2010:WorkflowViewState.IdRef="NClick_120" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="3b419811-40de-4043-8935-02188b14afd3" Version="V4">
                                                                                             <uix:NClick.Target>
                                                                                               <uix:TargetAnchorable BrowserURL="t2.services.demeter.zeus.gsi.gov.uk/prweb/PRWebLDAP3/app/AnimalHealth/E0f4wlAkcclA3PWutqEKfwQm_7vfKPJV*/!STANDARD" CVScreenId="56ef95ea-a88d-4cc0-9bc6-d5b910eb799c" ContentHash="m67hIuPexUyQSgOwnyPyiw" CvElementArea="1329, 1132, 270, 61" CvTextArea="1356, 1149, 220, 31" CvTextArgument="Update Test Result" CvType="Button" DesignTimeRectangle="1334, 1135, 264, 56" DesignTimeScaleFactor="1.75" ElementType="Button" FuzzySelectorArgument="&lt;webctrl name='PegaGadget1Ifr' tag='IFRAME' /&gt;&lt;webctrl name='reviewTestResults_pyWorkPage_6' tag='BUTTON' type='button' class='pzhc pzbutton' aaname='Update Test Result' check:innerText='Update Test Result' /&gt;" Guid="b89f4c59-cb54-4fb7-adc8-f5d70086de26" InformativeScreenshot="b95aa76619473ca4f1401ccf08e2cd84.png" Reference="u70FNKxx7EOHPBwkfez66Q/OBAFy8X8l0q6j8gHmqhLig" ScopeSelectorArgument="&lt;html app='msedge.exe' htmlwindowname='Composite_HQTIE1M9S206OZXX67NG2U6MATCKYB7SMA' title='Animal Health Portal' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
                                                                                                 <uix:TargetAnchorable.Anchors>
@@ -2580,12 +2675,18 @@ If(dtInvalidEarTags IsNot Nothing AndAlso dtInvalidEarTags.Rows.Count &gt; 0,
                                                                                             </uix:NClick.Target>
                                                                                           </uix:NClick>
                                                                                         </Sequence>
-                                                                                      </ActivityAction>
-                                                                                    </ui:RetryScope.ActivityBody>
-                                                                                    <ui:RetryScope.Condition>
-                                                                                      <ActivityFunc x:TypeArguments="x:Boolean" />
-                                                                                    </ui:RetryScope.Condition>
-                                                                                  </ui:RetryScope>
+                                                                                      </If.Then>
+                                                                                      <If.Else>
+                                                                                        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="523.4285714285714,90.85714285714286" sap2010:WorkflowViewState.IdRef="Sequence_282">
+                                                                                          <sap:WorkflowViewStateService.ViewState>
+                                                                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                                            </scg:Dictionary>
+                                                                                          </sap:WorkflowViewStateService.ViewState>
+                                                                                        </Sequence>
+                                                                                      </If.Else>
+                                                                                    </If>
+                                                                                  </Sequence>
                                                                                 </TryCatch.Try>
                                                                                 <TryCatch.Catches>
                                                                                   <Catch x:TypeArguments="s:Exception" sap:VirtualizedContainerService.HintSize="400,483.42857142857144" sap2010:WorkflowViewState.IdRef="Catch`1_6">
@@ -2599,20 +2700,94 @@ If(dtInvalidEarTags IsNot Nothing AndAlso dtInvalidEarTags.Rows.Count &gt; 0,
                                                                                       <ActivityAction.Argument>
                                                                                         <DelegateInArgument x:TypeArguments="s:Exception" Name="Nothing" />
                                                                                       </ActivityAction.Argument>
-                                                                                      <d:Generic_PopUp OUT_ProcessType="{x:Null}" OUT_strButtonSelected="{x:Null}" DisplayName="Generic PopUp" sap:VirtualizedContainerService.HintSize="394.2857142857143,411.42857142857144" IN_CSS_filepath="[&quot;/file://&quot; + Directory.GetCurrentDirectory + &quot;\Assets\Generic\InitialisationException.css&quot;]" IN_ErrorMessage="Unable to Complete uploading the ETNs to SAM" IN_PopupMessage="&lt;h1&gt;User assistance required&lt;/h1&gt;&lt;P&gt;I have encounterd a problem trying to click Update Test Results for Negatives&lt;/P&gt;&lt;P&gt;&lt;/P&gt;&lt;P&gt;Please update these manually and then change the test result to 'NEGATIVE' before clicking continue.&lt;/P&gt;&lt;BR&gt;" IN_PopupTitle="Department for Environment, Food and Rural Affairs" IN_WidthHeight="[{500,500}]" sap2010:WorkflowViewState.IdRef="Generic_PopUp_35">
+                                                                                      <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="560,1503.4285714285713" sap2010:WorkflowViewState.IdRef="Sequence_438">
+                                                                                        <Sequence.Variables>
+                                                                                          <Variable x:TypeArguments="x:String" Name="IN_PopupMessage" />
+                                                                                        </Sequence.Variables>
                                                                                         <sap:WorkflowViewStateService.ViewState>
                                                                                           <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                                             <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                                                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
                                                                                           </scg:Dictionary>
                                                                                         </sap:WorkflowViewStateService.ViewState>
-                                                                                      </d:Generic_PopUp>
+                                                                                        <If Condition="[strFailureStage = &quot;Checkbox&quot;]" sap:VirtualizedContainerService.HintSize="525.7142857142857,1013.1428571428571" sap2010:WorkflowViewState.IdRef="If_48">
+                                                                                          <If.Then>
+                                                                                            <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="486.85714285714283,227.42857142857142" sap2010:WorkflowViewState.IdRef="Sequence_439">
+                                                                                              <sap:WorkflowViewStateService.ViewState>
+                                                                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                                                </scg:Dictionary>
+                                                                                              </sap:WorkflowViewStateService.ViewState>
+                                                                                              <Assign sap:VirtualizedContainerService.HintSize="452.57142857142856,167.42857142857142" sap2010:WorkflowViewState.IdRef="Assign_234">
+                                                                                                <Assign.To>
+                                                                                                  <OutArgument x:TypeArguments="x:String">[IN_PopupMessage]</OutArgument>
+                                                                                                </Assign.To>
+                                                                                                <Assign.Value>
+                                                                                                  <InArgument x:TypeArguments="x:String">["&lt;h1&gt;User assistance required&lt;/h1&gt;&lt;p&gt;The robot was unable to finish selecting all ear tags that require a &lt;b&gt;Negative&lt;/b&gt; result.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Please manually select the following remaining ear tags:&lt;/b&gt;&lt;/p&gt;&lt;p&gt;" + String.Join("&lt;br&gt;", remainingNegativeTags) + "&lt;/p&gt;&lt;p&gt;Once these ear tags have been selected, choose &lt;b&gt;Negative&lt;/b&gt; from &lt;b&gt;Select &amp;amp; Apply Test Results&lt;/b&gt; and click &lt;b&gt;Update Test Result&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Once completed, click &lt;b&gt;Continue&lt;/b&gt;.&lt;/p&gt;"]</InArgument>
+                                                                                                </Assign.Value>
+                                                                                              </Assign>
+                                                                                            </Sequence>
+                                                                                          </If.Then>
+                                                                                          <If.Else>
+                                                                                            <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="486.85714285714283,645.7142857142857" sap2010:WorkflowViewState.IdRef="Sequence_440">
+                                                                                              <sap:WorkflowViewStateService.ViewState>
+                                                                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                                                </scg:Dictionary>
+                                                                                              </sap:WorkflowViewStateService.ViewState>
+                                                                                              <If Condition="[strFailureStage = &quot;SelectResult&quot;]" sap:VirtualizedContainerService.HintSize="452.57142857142856,585.7142857142857" sap2010:WorkflowViewState.IdRef="If_49">
+                                                                                                <If.Then>
+                                                                                                  <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450.2857142857143,227.42857142857142" sap2010:WorkflowViewState.IdRef="Sequence_441">
+                                                                                                    <sap:WorkflowViewStateService.ViewState>
+                                                                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                                                      </scg:Dictionary>
+                                                                                                    </sap:WorkflowViewStateService.ViewState>
+                                                                                                    <Assign sap:VirtualizedContainerService.HintSize="416,167.42857142857142" sap2010:WorkflowViewState.IdRef="Assign_236">
+                                                                                                      <Assign.To>
+                                                                                                        <OutArgument x:TypeArguments="x:String">[IN_PopupMessage]</OutArgument>
+                                                                                                      </Assign.To>
+                                                                                                      <Assign.Value>
+                                                                                                        <InArgument x:TypeArguments="x:String">["&lt;h1&gt;User assistance required&lt;/h1&gt;&lt;p&gt;The ear tags requiring a &lt;b&gt;Negative&lt;/b&gt; result have been selected, but the robot was unable to select &lt;b&gt;Negative&lt;/b&gt; from the &lt;b&gt;Select &amp;amp; Apply Test Results&lt;/b&gt; dropdown.&lt;/p&gt;&lt;p&gt;Please select &lt;b&gt;Negative&lt;/b&gt;, then click &lt;b&gt;Update Test Result&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Once completed, click &lt;b&gt;Continue&lt;/b&gt;.&lt;/p&gt;"]</InArgument>
+                                                                                                      </Assign.Value>
+                                                                                                    </Assign>
+                                                                                                  </Sequence>
+                                                                                                </If.Then>
+                                                                                                <If.Else>
+                                                                                                  <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450.2857142857143,227.42857142857142" sap2010:WorkflowViewState.IdRef="Sequence_442">
+                                                                                                    <sap:WorkflowViewStateService.ViewState>
+                                                                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                                                      </scg:Dictionary>
+                                                                                                    </sap:WorkflowViewStateService.ViewState>
+                                                                                                    <Assign sap:VirtualizedContainerService.HintSize="416,167.42857142857142" sap2010:WorkflowViewState.IdRef="Assign_237">
+                                                                                                      <Assign.To>
+                                                                                                        <OutArgument x:TypeArguments="x:String">[IN_PopupMessage]</OutArgument>
+                                                                                                      </Assign.To>
+                                                                                                      <Assign.Value>
+                                                                                                        <InArgument x:TypeArguments="x:String">["&lt;h1&gt;User assistance required&lt;/h1&gt;&lt;p&gt;The ear tags requiring a &lt;b&gt;Negative&lt;/b&gt; result have been selected and &lt;b&gt;Negative&lt;/b&gt; has been chosen.&lt;/p&gt;&lt;p&gt;The robot was unable to click &lt;b&gt;Update Test Result&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Please click &lt;b&gt;Update Test Result&lt;/b&gt; manually.&lt;/p&gt;&lt;p&gt;Once completed, click &lt;b&gt;Continue&lt;/b&gt;.&lt;/p&gt;"]</InArgument>
+                                                                                                      </Assign.Value>
+                                                                                                    </Assign>
+                                                                                                  </Sequence>
+                                                                                                </If.Else>
+                                                                                              </If>
+                                                                                            </Sequence>
+                                                                                          </If.Else>
+                                                                                        </If>
+                                                                                        <d:Generic_PopUp OUT_ProcessType="{x:Null}" OUT_strButtonSelected="{x:Null}" DisplayName="Generic PopUp" sap:VirtualizedContainerService.HintSize="525.7142857142857,430.2857142857143" IN_CSS_filepath="[&quot;/file://&quot; + Directory.GetCurrentDirectory + &quot;\Assets\Generic\InitialisationException.css&quot;]" IN_ErrorMessage="Unable to complete the Negative test-result update" IN_PopupMessage="[IN_PopupMessage]" IN_PopupTitle="Department for Environment, Food and Rural Affairs" IN_WidthHeight="[{500,500}]" sap2010:WorkflowViewState.IdRef="Generic_PopUp_35">
+                                                                                          <sap:WorkflowViewStateService.ViewState>
+                                                                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                                                            </scg:Dictionary>
+                                                                                          </sap:WorkflowViewStateService.ViewState>
+                                                                                        </d:Generic_PopUp>
+                                                                                      </Sequence>
                                                                                     </ActivityAction>
                                                                                   </Catch>
                                                                                 </TryCatch.Catches>
                                                                               </TryCatch>
                                                                             </Sequence>
-                                                                            <Assign DisplayName="Assign intRowNumber to 0" sap:VirtualizedContainerService.HintSize="468.57142857142856,117.14285714285714" sap2010:WorkflowViewState.IdRef="Assign_125">
+                                                                            <Assign DisplayName="Assign intRowNumber to 0" sap:VirtualizedContainerService.HintSize="673.1428571428571,176.57142857142858" sap2010:WorkflowViewState.IdRef="Assign_125">
                                                                               <Assign.To>
                                                                                 <OutArgument x:TypeArguments="x:Int32">[intRowNumber]</OutArgument>
                                                                               </Assign.To>
@@ -2620,7 +2795,7 @@ If(dtInvalidEarTags IsNot Nothing AndAlso dtInvalidEarTags.Rows.Count &gt; 0,
                                                                                 <InArgument x:TypeArguments="x:Int32">1</InArgument>
                                                                               </Assign.Value>
                                                                             </Assign>
-                                                                            <Sequence DisplayName="Resample Eartags" sap:VirtualizedContainerService.HintSize="468.57142857142856,57.142857142857146" sap2010:WorkflowViewState.IdRef="Sequence_288">
+                                                                            <Sequence DisplayName="Resample Eartags" sap:VirtualizedContainerService.HintSize="673.1428571428571,57.142857142857146" sap2010:WorkflowViewState.IdRef="Sequence_288">
                                                                               <sap:WorkflowViewStateService.ViewState>
                                                                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                                   <x:Boolean x:Key="IsExpanded">False</x:Boolean>
@@ -2820,7 +2995,7 @@ If(dtInvalidEarTags IsNot Nothing AndAlso dtInvalidEarTags.Rows.Count &gt; 0,
                                                                                 </TryCatch.Catches>
                                                                               </TryCatch>
                                                                             </Sequence>
-                                                                            <Assign DisplayName="Assign intRowNumber to 0" sap:VirtualizedContainerService.HintSize="468.57142857142856,117.14285714285714" sap2010:WorkflowViewState.IdRef="Assign_128">
+                                                                            <Assign DisplayName="Assign intRowNumber to 0" sap:VirtualizedContainerService.HintSize="673.1428571428571,176.57142857142858" sap2010:WorkflowViewState.IdRef="Assign_128">
                                                                               <Assign.To>
                                                                                 <OutArgument x:TypeArguments="x:Int32">[intRowNumber]</OutArgument>
                                                                               </Assign.To>
@@ -2828,7 +3003,7 @@ If(dtInvalidEarTags IsNot Nothing AndAlso dtInvalidEarTags.Rows.Count &gt; 0,
                                                                                 <InArgument x:TypeArguments="x:Int32">1</InArgument>
                                                                               </Assign.Value>
                                                                             </Assign>
-                                                                            <Sequence DisplayName="Rejected Eartags" sap:VirtualizedContainerService.HintSize="468.57142857142856,50.285714285714285" sap2010:WorkflowViewState.IdRef="Sequence_293">
+                                                                            <Sequence DisplayName="Rejected Eartags" sap:VirtualizedContainerService.HintSize="673.1428571428571,50.285714285714285" sap2010:WorkflowViewState.IdRef="Sequence_293">
                                                                               <sap:WorkflowViewStateService.ViewState>
                                                                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                                   <x:Boolean x:Key="IsExpanded">False</x:Boolean>
@@ -3019,7 +3194,7 @@ If(dtInvalidEarTags IsNot Nothing AndAlso dtInvalidEarTags.Rows.Count &gt; 0,
                                                                               </TryCatch>
                                                                             </Sequence>
                                                                           </Sequence>
-                                                                          <Sequence DisplayName="Check for Pending Eartags" sap:VirtualizedContainerService.HintSize="502.85714285714283,50.285714285714285" sap2010:WorkflowViewState.IdRef="Sequence_331">
+                                                                          <Sequence DisplayName="Check for Pending Eartags" sap:VirtualizedContainerService.HintSize="707.4285714285714,50.285714285714285" sap2010:WorkflowViewState.IdRef="Sequence_331">
                                                                             <sap:WorkflowViewStateService.ViewState>
                                                                               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                                 <x:Boolean x:Key="IsExpanded">False</x:Boolean>
@@ -3064,14 +3239,14 @@ If(dtInvalidEarTags IsNot Nothing AndAlso dtInvalidEarTags.Rows.Count &gt; 0,
                                                                       </scg:Dictionary>
                                                                     </sap:WorkflowViewStateService.ViewState>
                                                                   </uix:NApplicationCard>
-                                                                  <Sequence DisplayName="Check whether there are any remaining eartags" sap:VirtualizedContainerService.HintSize="571.4285714285714,582.8571428571429" sap2010:WorkflowViewState.IdRef="Sequence_298">
+                                                                  <Sequence DisplayName="Check whether there are any remaining eartags" sap:VirtualizedContainerService.HintSize="776,550.2857142857143" sap2010:WorkflowViewState.IdRef="Sequence_298">
                                                                     <sap:WorkflowViewStateService.ViewState>
                                                                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                                         <x:Boolean x:Key="IsPinned">False</x:Boolean>
                                                                       </scg:Dictionary>
                                                                     </sap:WorkflowViewStateService.ViewState>
-                                                                    <If Condition="[dtEarTags.AsEnumerable().&#xA;Any(Function(r) Not dtExtractedResults.AsEnumerable().&#xA;    Any(Function(x) x(&quot;OAI&quot;).ToString.Trim.Equals(r(&quot;EarTag&quot;).ToString.Trim, StringComparison.OrdinalIgnoreCase)))]" DisplayName="Are their remaining eartags?" sap:VirtualizedContainerService.HintSize="502.85714285714283,500" sap2010:WorkflowViewState.IdRef="If_36">
+                                                                    <If Condition="[dtEarTags.AsEnumerable().&#xA;Any(Function(r) Not dtExtractedResults.AsEnumerable().&#xA;    Any(Function(x) x(&quot;OAI&quot;).ToString.Trim.Equals(r(&quot;EarTag&quot;).ToString.Trim, StringComparison.OrdinalIgnoreCase)))]" DisplayName="Are their remaining eartags?" sap:VirtualizedContainerService.HintSize="470.85714285714283,467.42857142857144" sap2010:WorkflowViewState.IdRef="If_36">
                                                                       <sap:WorkflowViewStateService.ViewState>
                                                                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
