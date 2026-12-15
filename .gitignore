@@ -1,0 +1,106 @@
+# ==========================================
+# UiPath - Git Ignore Configuration
+# Tested against: UiPath Studio 25.0.10 (update if the version changes)
+# ==========================================
+
+# ---- UiPath Studio local / generated files ----
+.local/
+.screenshots/
+.settings/
+.tmh/
+# VERIFY these two paths in your project before relying on them
+**/.images/.design/
+**/ObjectRepositoryTargetData/.content
+# Optional decisions (left commented out on purpose):
+# .objects/    <- Object Repository; may be needed if you use it, but its screenshots can contain PII
+# .storage/    <- not needed on 25.0.10 per testing; older versions may need .storage/.runtime
+
+# ---- Exception screenshots ----
+**/Exceptions_Screenshots/
+
+# ---- Runtime data ----
+**/Assets/AudioValidationStation/call_review_data*
+**/Assets/SpeechToText/ggml-large*
+**/Assets/ImageValidationStation/image_validation_data*
+
+# ---- Local settings and credentials ----
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.key
+*.pem
+*.jks
+*.kdbx
+**/*secret*
+**/*credential*
+# Don't let the two lines above hide workflows (e.g. GetCredentials.xaml)
+!**/*.xaml
+
+# ---- Logs ----
+*.log
+
+# ---- Temporary and backup files ----
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# ---- Windows / OS generated files ----
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ---- Development environment ----
+.vs/
+.vscode/
+.idea/
+
+# ---- .NET build outputs ----
+**/bin/
+**/obj/
+
+# ---- UiPath generated packages ----
+*.nupkg
+
+# ---- Data and document files (public repo: keep real data out) ----
+*.csv
+*.xls
+*.xlsx
+*.xlsm
+*.doc
+*.docx
+*.pptx
+*.pdf
+*.msg
+*.eml
+*.zip
+*.db
+*.sqlite
+
+# Files the process needs to run. READ THEM FIRST: no PII, secrets or internal values.
+!**/Data/Config.xlsx
+# !**/Templates/**
+
+# ---- Audio files ----
+*.wav
+*.mp3
+*.m4a
+
+# ---- JSON: do NOT add a blanket *.json (it breaks project.json etc.) ----
+# These exceptions are guards in case someone adds a JSON ignore later.
+!**/project.json
+!**/entry-points.json
+!**/.project/
+!**/.project/**
+!**/globalVariables.json
+!**/DocumentProcessing/taxonomy.json
+!**/learning path.json
+
+# ---- Test files ----
+**/Test Sequence.xaml
+**/Sequence.xaml
+**/Sequence?.xaml
+**/Sequence??.xaml
