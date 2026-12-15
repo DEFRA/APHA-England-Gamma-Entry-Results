@@ -1,0 +1,33 @@
+# PII scanner allowlist - reviewed false positives.
+# <sha256 of rule+path+value>  # rule  path   |   path:<wildcard> to skip files
+818f87b59c571da66fa451faa0a98446d8940cabbf0d29e055a6550495bf6b74  # uk-postcode  APHA-England-Gamme-Entry-Results/.storage/.runtime/DesignTimeTargetImagePersistenceService/87d2ad88-56ce-4801-ba0e-c05a88274563
+3cf6fe61e3e76752fecc416ac70f420c29c5ee6f9208a6a84f5614532ab7c0ad  # uk-postcode  APHA-England-Gamme-Entry-Results/.storage/.runtime/DesignTimeTargetImagePersistenceService/051a6865-984e-4c92-9e45-20eb2daeb49d
+13655a89d7799869a6a2142abb73b2c51eaff172f2edff8977cfe16168e911bc  # uk-postcode  APHA-England-Gamme-Entry-Results/.objects/b7Ms/sJVV/5AKw/.data/ObjectRepositoryScreenData/.content
+b03f5eb3c650d3e215d91317756eaac33a39db5fb595ede21ee13a872ddc8ac6  # uk-postcode  APHA-England-Gamme-Entry-Results/.storage/.runtime/DesignTimeTargetImagePersistenceService/3ef91bb9-3ccc-4f8c-a539-80554b983fe0
+e48fb8cc58c0e030c7a7cf83dc43aad5622f992b7644ce773da7e1be5b40b95c  # uk-postcode  APHA-England-Gamme-Entry-Results/.local/AllDependencies.json
+4aa6e4749888449971f6713f92771faf124be05824b180e2f8f2bd8558713d9e  # email  APHA-England-Gamme-Entry-Results/Process/Process Transaction.xaml
+5b93a3be80c36c60390002dbe3a4f98fb28924ca181a85a84e89f7f1aa9c5892  # uk-postcode  APHA-England-Gamme-Entry-Results/Process/Process Transaction.xaml
+379526043b0a1acd47f5a1ff520c5ed1d91d2164eaec59eaddbbefc52231153b  # uk-postcode  APHA-England-Gamme-Entry-Results/Process/Process Transaction.xaml
+e2b1a9b97d53814975877fa536252d4b0bad8cc6324995a795c01b97b056762d  # uk-postcode  APHA-England-Gamme-Entry-Results/Process/Process Transaction.xaml
+6a876234c280fdb9cafbadcce631c5e3ae0a6bcb6ddef164d6874ae6ed75dee8  # uk-postcode  APHA-England-Gamme-Entry-Results/.storage/.runtime/DesignTimeTargetImagePersistenceService/499699bb-d629-4b06-ab60-c5f07f7f9245
+6e325249e3cb90909236a8fa81e2223fa3b6881cc761579e9ee8418dbd2105ac  # uk-postcode  APHA-England-Gamme-Entry-Results/.storage/.runtime/DesignTimeTargetImagePersistenceService/552890f0-5d5c-4e19-8ccf-589c4a7f2f8a
+326a5a06bf974873836e59a18b7c79801ac85e88c57caa2bdd0dfb7520f2cfad  # uk-postcode  APHA-England-Gamme-Entry-Results/.storage/.runtime/DesignTimeTargetImagePersistenceService/b78f44fb-b94a-4c0b-864c-6931bcbf9245
+2284e419d175dc0c1842a2a66e53c859de52ef9fb6999d919521c754c15aeefe  # uk-postcode  APHA-England-Gamme-Entry-Results/.objects/VR-u/GBJx/sGD4/.data/ObjectRepositoryScreenData/.content
+c29cd894c0efc8937e12fde52699f7c50bbb644db31da529aeb27d325aa9ccc1  # uk-postcode  APHA-England-Gamme-Entry-Results/.storage/.runtime/DesignTimeTargetImagePersistenceService/2a963490-af2f-4488-af96-e15317376221
+aa75d3f46024a24d6b5aa4c44aad40871366a212a1da560e21835ce09ae04d48  # uk-postcode  APHA-England-Gamme-Entry-Results/.objects/b7Ms/sJVV/0Bcn/.data/ObjectRepositoryScreenData/.content
+df21d33233353cf8855d44ab85db252c76f5d745b25351fcf840e89b211d0a57  # uk-postcode  APHA-England-Gamme-Entry-Results/.storage/.runtime/DesignTimeTargetImagePersistenceService/b67cbd2d-47d8-4e37-bb22-3cebd9773bba
+12f47f11e46510899f281843822a1d1a1bf35f9f84cb183c5f0d2ba8fe03e79e  # uk-postcode  APHA-England-Gamme-Entry-Results/.objects/b7Ms/sJVV/UZOq/.data/ObjectRepositoryScreenData/.content
+22f14fd4cc8ea9afd1f6698c5d4f5a5015e783008c7f576919ce5eea9de9d56a  # uk-postcode  APHA-England-Gamme-Entry-Results/.objects/b7Ms/sJVV/F0AJ/.data/ObjectRepositoryScreenData/.content
+4d6ace1d35d241abd1322d32747c481f8b67280784547e00f94e2154b0769326  # uk-postcode  APHA-England-Gamme-Entry-Results/.storage/.runtime/DesignTimeTargetImagePersistenceService/83f8c8b5-5328-41dd-9b22-42b9015d9f58
+a8ef1ff192ee21bd68f552c7911a273f7eee66678e84783c657b20882757906f  # uk-postcode  APHA-England-Gamme-Entry-Results/.storage/.runtime/DesignTimeTargetImagePersistenceService/83f8c8b5-5328-41dd-9b22-42b9015d9f58
+d3f92043a2b3e7a3f12b5110103c9fb94a64bed09a4cd27c133c189527892ca7  # uk-postcode  APHA-England-Gamme-Entry-Results/.storage/.runtime/AncestryPersistenceService/686622dc-0bb3-468c-832f-fa64ab97394a_4f478389-cdba-4f8f-8f0c-2e3da1d2329f
+4cbf40011d578820b2407f53154532c9c6be1a859a980c3e72d5aea44d817ef9  # uk-postcode  APHA-England-Gamme-Entry-Results/.objects/b7Ms/sJVV/OJN2/.data/ObjectRepositoryScreenData/.content
+b6919d30901a94780914ed0dd6d7c8290fc47f0263527bb75aeae26fde2c751c  # uk-postcode  APHA-England-Gamme-Entry-Results/.storage/.runtime/DesignTimeTargetImagePersistenceService/4c6c776e-40bc-4bc0-8a8c-7458622871fc
+20f334ac502fddbff48551b2eaa246afd45e9dcd86709d837465fc7a3407f06d  # email  APHA-England-Gamme-Entry-Results/Test Sequence.xaml
+b141430fef4953a0f51229c795fc25815b72ba69d750b91553dd482d9c076592  # email  APHA-England-Gamme-Entry-Results/Test Sequence.xaml
+2619d507add408820e7f971698677b623e4d443c614d36380f7712581229b417  # uk-postcode  APHA-England-Gamme-Entry-Results/Test Sequence.xaml
+fd2ee43d132d3f99b172317fd1d5ca43ac4b661ac6572fdf6c1b58094478a46d  # uk-postcode  APHA-England-Gamme-Entry-Results/Test Sequence.xaml
+87d6f8e97205626236192da63853d96a91f0844910946ee1eae2a766b2021d3d  # uk-postcode  APHA-England-Gamme-Entry-Results/Test Sequence.xaml
+ada4354ac481659049cd8d43b257c74c6353c2a8f662206bc11437c55b1ba6f5  # uk-postcode  APHA-England-Gamme-Entry-Results/Test Sequence.xaml
+216ad37f8b97b0c2d806bddb6482f0e0db72f177fe0cf94a4d7347a15f4de983  # uk-postcode  APHA-England-Gamme-Entry-Results/.objects/b7Ms/sJVV/wY3O/.data/ObjectRepositoryScreenData/.content
+5db1d43a7cf7a3f53adc1a3c46202bba09a61406308535bdcf840c9118a7aa3b  # uk-postcode  APHA-England-Gamme-Entry-Results/.storage/.runtime/DesignTimeTargetImagePersistenceService/979169d3-7765-44ca-8e83-eceaf3e4bf25
